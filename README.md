@@ -28,8 +28,3 @@ The same flow, with more detail on the reliability layer, is in [docs/ARCHITECTU
 - [docs/SELECTED_IMPLEMENTATION.md](docs/SELECTED_IMPLEMENTATION.md): a handful of real code fragments, each one a direct response to a specific failure, not a general purpose toolkit.
 - [agentic-reliability-study/](agentic-reliability-study/): runnable scenarios and evaluators, built on the Strands Evals SDK, asking whether the agent recovers from failure by design or by luck. Includes two regression replays: one that reproduces a real, previously-fixed bug on command, and one honest negative result that doesn't.
 
-## What is coming
-
-More, as the next article in the series takes shape.
-
-Work in progress.
