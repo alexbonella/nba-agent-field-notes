@@ -4,6 +4,10 @@ Companion repo for an article series on transitioning from Data Engineering to A
 
 This repo is not a clone and run artifact. It holds the reasoning behind the real decisions made while building and operating the agent: what broke, why, what was tried, and what shipped. The full implementation, complete Terraform, the full system prompt, the full codebase, stays in a private lab repo and is intentionally not reproduced here.
 
+> 📖 **Read the articles first:**
+> 1. [I Built an NBA AI Agent. Then I Tried to Break It](https://builder.aws.com/content/3KblerFGwtxylcHVQdq16QV4bL2/i-built-an-nba-ai-agent-then-i-tried-to-break-it): five failures where data engineering instincts and agent behavior diverged, and the two fixes that came out of them.
+> 2. [I Broke My NBA AI Agent. Then I Tried to Prove It Could Recover](https://builder.aws.com/content/3Ke9hP38frkDh09ldTTdG8Z3mpZ/i-broke-my-nba-ai-agent-then-i-tried-to-prove-it-could-recover): recovery tests, a fabricated number the LLM judge approved, and a regression test for a known fix.
+
 ## Architecture at a glance
 
 ![Infrastructure diagram: Streamlit, Strands Agent, AWS Lambda, Amazon Bedrock, CloudWatch, and the NBA Stats API](media/infra_diagram.png)
